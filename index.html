@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gender Equality Resources</title>
+    <link rel="stylesheet" href="style.css"> <!-- Linked CSS -->
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Gender Equality Resources</h1>
+            <nav>
+                <ul>
+                    <li><a href="#guidance">Guidance</a></li>
+                    <li><a href="#rules">Rules</a></li>
+                    <li><a href="#association">Association</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#video">Video</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="showcase">
+        <div class="container">
+            <h1>Promoting Gender Equality</h1>
+            <p>Empowering everyone to achieve equality and justice.</p>
+            <div class="showcase-content">
+                <p>We aim to create a society where all genders have equal opportunities, fair treatment, and safety. From education and leadership to protection against violence, we promote fairness, inclusion, and respect for everyone.</p>
+                <ul>
+                    <li>Equal access to education and jobs</li>
+                    <li>Leadership opportunities for all genders</li>
+                    <li>Protection against gender-based violence</li>
+                    <li>Fostering fairness and inclusion</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="guidance" class="section">
+        <div class="container">
+            <h2>Guidance</h2>
+            <p>Gender equality means that the different behaviors, aspirations, and needs of women and men are considered, valued, and favored equally. It doesn't mean that women and men have to become the same, but their rights, responsibilities, and opportunities will not depend on whether they are born male or female.</p>
+        </div>
+    </section>
+
+    <section id="rules" class="section">
+        <div class="container">
+            <h2>Rules</h2>
+            <p>Here are some key rules for promoting gender equality:</p>
+            <ul>
+                <li>Ensure equal access to education for all genders.</li>
+                <li>Promote equal pay for equal work.</li>
+                <li>Encourage women to participate in decision-making processes.</li>
+                <li>Prevent and respond to gender-based violence.</li>
+                <li>Support policies and laws that promote gender equality.</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="association" class="section">
+        <div class="container">
+            <h2>Association</h2>
+            <p><strong>Women Safety Wing:</strong> 
+                <a href="https://womensafetywing.telangana.gov.in/get-help-by-location/" target="_blank">Telangana Police Women Safety Wing</a>
+            </p>
+            <p><strong>Telangana State Commission for Women:</strong> 
+                <a href="https://tscw.telangana.gov.in/contact/" target="_blank">Click here</a>
+            </p>
+            <p><strong>Nearest Police Station:</strong> 
+                <a href="https://maps.google.com/?q=nearest+police+station" target="_blank">Find on Google Maps</a>
+            </p>
+        </div>
+    </section>
+
+    <section id="services" class="section">
+        <div class="container" style="text-align: center;">
+            <h2>Services & Helplines</h2>
+            <p>If you need help or guidance regarding gender equality issues, please use the buttons below:</p>
+            
+            <button class="button" onclick="window.location.href='tel:181'">Call Helpline (181)</button>
+            <button class="button" onclick="window.location.href='tel:100'">Police Helpline (100)</button>
+            <button class="button" onclick="window.location.href='tel:108'">Emergency (108)</button>
+        </div>
+    </section>
+
+    <!-- Video Section -->
+    <section id="video" class="section">
+        <div class="container" style="text-align: center;">
+            <h2>Learn About Gender Equality</h2>
+            <iframe width="80%" height="450" 
+                    src="https://www.youtube.com/embed/8z_3p5hKl68" 
+                    title="Gender Equality Video" 
+                    frameborder="0" 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                    allowfullscreen>
+            </iframe>
+        </div>
+    </section>
+
+    <footer>
+        <p>Gender Equality Resources &copy; 2025 | Service point to help</p>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button onclick="topFunction()" id="topBtn" title="Go to top">↑</button>
+
+    <script>
+        // Back to top button functionality
+        let topBtn = document.getElementById("topBtn");
+        window.onscroll = function() {
+            if (document.body.scrollTop > 200 || document.documentElement.scrollTop > 200) {
+                topBtn.style.display = "block";
+            } else {
+                topBtn.style.display = "none";
+            }
+        };
+        function topFunction() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+    </script>
+</body>
+</html>
